@@ -1,5 +1,7 @@
 # Análise de Chegada de Turistas no Brasil
 
+> 🎓 **Projeto acadêmico**
+
 Este projeto utiliza a plataforma Orange Data Mining para analisar dados sobre a chegada de turistas estrangeiros ao Brasil. O fluxo de trabalho processa e visualiza dados demográficos e temporais para identificar padrões e tendências no turismo brasileiro.
 
 ## Tecnologias Utilizadas
@@ -23,12 +25,12 @@ Este projeto utiliza a plataforma Orange Data Mining para analisar dados sobre a
 
 3. **Execute o fluxo de trabalho**:
    - Abra o Orange
-   - Carregue o arquivo `projetoFase02.ows`
+   - Carregue o arquivo `dados_turistas_out23.ows`
    - Conecte o widget "CSV File Import" ao arquivo `chegada_turistas_out23.csv`
 
 ## Como Usar o Projeto
 
-O fluxo de trabalho principal (`projetoFase02.ows`) realiza:
+O fluxo de trabalho principal (`dados_turistas_out23.ows`) realiza:
 
 1. **Pré-processamento**:
    - Seleção de atributos relevantes
